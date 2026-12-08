@@ -1,0 +1,16 @@
+schema_version = 1
+
+[browser]
+activation_mode = "single_click"
+always_show_status_bar = true
+always_show_tab_bar = false
+chooser_sort_by = "modified"
+compact_menus = false
+grid_icon_size = 64
+miller_column_width = 180
+remember_folder_views = true
+show_hidden = false
+show_preview = false
+show_recent = false
+single_click_location_edit = true
+view_mode = "list"
